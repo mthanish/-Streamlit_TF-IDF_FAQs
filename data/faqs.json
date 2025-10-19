@@ -1,0 +1,24 @@
+{
+  "faqs": [
+    {
+      "question": "What is TF-IDF?",
+      "answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It is a statistical measure used to evaluate the importance of a word in a document relative to a collection of documents."
+    },
+    {
+      "question": "How does cosine similarity work?",
+      "answer": "Cosine similarity measures the cosine of the angle between two non-zero vectors in an inner product space. It is used to determine how similar two documents are, regardless of their size."
+    },
+    {
+      "question": "What is Streamlit?",
+      "answer": "Streamlit is an open-source app framework for Machine Learning and Data Science projects. It allows you to create web applications for your data projects with minimal effort."
+    },
+    {
+      "question": "How can I install the required packages?",
+      "answer": "You can install the required packages by running 'pip install -r requirements.txt' in your terminal."
+    },
+    {
+      "question": "Can I customize the FAQ entries?",
+      "answer": "Yes, you can customize the FAQ entries by modifying the 'data/faqs.json' file to include your own questions and answers."
+    }
+  ]
+}
